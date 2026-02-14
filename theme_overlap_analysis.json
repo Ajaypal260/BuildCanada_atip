@@ -1,0 +1,5195 @@
+{
+  "summary": {
+    "total_organizations": 112,
+    "unique_theme_labels": 27,
+    "themes_shared_by_5plus": 27,
+    "themes_shared_by_3plus": 27,
+    "themes_unique_to_one_dept": 0
+  },
+  "overlaps": [
+    {
+      "theme": "Other / Uncategorized",
+      "num_departments": 89,
+      "total_requests": 7379,
+      "departments": [
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 2043,
+          "percentage": 40.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 592,
+          "percentage": 51.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 568,
+          "percentage": 43.4
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 491,
+          "percentage": 30.4
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 429,
+          "percentage": 22.4
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 371,
+          "percentage": 52.6
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 353,
+          "percentage": 35.3
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 250,
+          "percentage": 18.8
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 224,
+          "percentage": 14.0
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 193,
+          "percentage": 32.1
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 187,
+          "percentage": 26.1
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 186,
+          "percentage": 14.7
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 172,
+          "percentage": 23.6
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 148,
+          "percentage": 14.8
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 140,
+          "percentage": 16.2
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 139,
+          "percentage": 32.1
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 137,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 117,
+          "percentage": 23.7
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 69,
+          "percentage": 10.1
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 67,
+          "percentage": 55.4
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 61,
+          "percentage": 11.1
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 46,
+          "percentage": 35.4
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 43,
+          "percentage": 49.4
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 27,
+          "percentage": 36.0
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 25,
+          "percentage": 28.7
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 18,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Pacific Economic Development Canada",
+          "request_count": 17,
+          "percentage": 89.5
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 16,
+          "percentage": 44.4
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 16,
+          "percentage": 13.6
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 15,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 13,
+          "percentage": 23.6
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 12,
+          "percentage": 26.1
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 12,
+          "percentage": 16.9
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 11,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 10,
+          "percentage": 18.2
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 8,
+          "percentage": 50.0
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 8,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 8,
+          "percentage": 44.4
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 8,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 7,
+          "percentage": 53.8
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 7,
+          "percentage": 21.2
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 7,
+          "percentage": 20.6
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 7,
+          "percentage": 6.0
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 6,
+          "percentage": 8.6
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 6,
+          "percentage": 40.0
+        },
+        {
+          "organization": "Canada-Newfoundland and Labrador Offshore Petroleum Board",
+          "request_count": 5,
+          "percentage": 62.5
+        },
+        {
+          "organization": "Canadian Museum for Human Rights",
+          "request_count": 5,
+          "percentage": 41.7
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 5,
+          "percentage": 21.7
+        },
+        {
+          "organization": "Financial Transactions and Reports Analysis Centre of Canada",
+          "request_count": 5,
+          "percentage": 71.4
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 4,
+          "percentage": 10.8
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 4,
+          "percentage": 17.4
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 4,
+          "percentage": 9.1
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 3,
+          "percentage": 17.6
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 3,
+          "percentage": 8.8
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 3,
+          "percentage": 9.7
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 3,
+          "percentage": 30.0
+        },
+        {
+          "organization": "Pacific Pilotage Authority Canada",
+          "request_count": 3,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 2,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 2,
+          "percentage": 11.1
+        },
+        {
+          "organization": "Canada School of Public Service",
+          "request_count": 2,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Canadian Commercial Corporation",
+          "request_count": 2,
+          "percentage": 15.4
+        },
+        {
+          "organization": "Canadian Museum of Immigration at Pier 21",
+          "request_count": 2,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Farm Credit Canada",
+          "request_count": 2,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Military Police Complaints Commission of Canada",
+          "request_count": 2,
+          "percentage": 10.5
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 2,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 2,
+          "percentage": 6.2
+        },
+        {
+          "organization": "Women and Gender Equality Canada",
+          "request_count": 2,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Accessibility Standards Canada",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canada Foundation for Innovation",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Canada Lands Company CLC Limited",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Canada Science and Technology Museum",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 1,
+          "percentage": 7.1
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Communications Security Establishment Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Copyright Board Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Export Development Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Marine Atlantic Inc",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Military Grievances External Review Committee",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Montreal Port Authority",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Office of the Auditor General of Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Public Services and Procurement Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Royal Canadian Mint",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Shared Services Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Toronto Port Authority",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Transport Canada",
+          "request_count": 1,
+          "percentage": 11.1
+        }
+      ]
+    },
+    {
+      "theme": "Transport / Infrastructure",
+      "num_departments": 74,
+      "total_requests": 1643,
+      "departments": [
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 162,
+          "percentage": 16.2
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 150,
+          "percentage": 7.8
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 143,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 126,
+          "percentage": 18.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 97,
+          "percentage": 7.6
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 89,
+          "percentage": 5.5
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 81,
+          "percentage": 6.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 80,
+          "percentage": 7.0
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 73,
+          "percentage": 10.4
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 61,
+          "percentage": 11.1
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 55,
+          "percentage": 7.5
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 51,
+          "percentage": 3.9
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 50,
+          "percentage": 5.8
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 47,
+          "percentage": 4.7
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 47,
+          "percentage": 39.8
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 39,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 36,
+          "percentage": 7.3
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 30,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 29,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 22,
+          "percentage": 3.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 21,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 17,
+          "percentage": 45.9
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 11,
+          "percentage": 8.5
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 11,
+          "percentage": 34.4
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 9,
+          "percentage": 20.5
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 8,
+          "percentage": 11.4
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 6,
+          "percentage": 3.9
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 6,
+          "percentage": 8.8
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 5,
+          "percentage": 5.7
+        },
+        {
+          "organization": "Transport Canada",
+          "request_count": 5,
+          "percentage": 55.6
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 4,
+          "percentage": 17.4
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 4,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 3,
+          "percentage": 17.6
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 3,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 3,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 3,
+          "percentage": 8.8
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 3,
+          "percentage": 3.4
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 3,
+          "percentage": 11.5
+        },
+        {
+          "organization": "Accessibility Standards Canada",
+          "request_count": 2,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Canada Foundation for Innovation",
+          "request_count": 2,
+          "percentage": 66.7
+        },
+        {
+          "organization": "Canada Lands Company CLC Limited",
+          "request_count": 2,
+          "percentage": 40.0
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 2,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Canada Science and Technology Museum",
+          "request_count": 2,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 2,
+          "percentage": 6.5
+        },
+        {
+          "organization": "Marine Atlantic Inc",
+          "request_count": 2,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Montreal Port Authority",
+          "request_count": 2,
+          "percentage": 40.0
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 2,
+          "percentage": 12.5
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 2,
+          "percentage": 5.6
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 2,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 2,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 2,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canada Deposit Insurance Corporation",
+          "request_count": 1,
+          "percentage": 9.1
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Forces Morale and Welfare Services",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Canadian Museum for Human Rights",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Copyright Board Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Destination Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Financial Transactions and Reports Analysis Centre of Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Halifax Port Authority",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 1,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 1,
+          "percentage": 3.0
+        },
+        {
+          "organization": "Jacques Cartier and Champlain Bridges Incorporated",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Military Police Complaints Commission of Canada",
+          "request_count": 1,
+          "percentage": 5.3
+        },
+        {
+          "organization": "Office of the Administrator of the Fund for Railway Accidents Involving Designat",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Prince Rupert Port Authority",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Toronto Port Authority",
+          "request_count": 1,
+          "percentage": 50.0
+        }
+      ]
+    },
+    {
+      "theme": "Employee / HR / Staffing",
+      "num_departments": 72,
+      "total_requests": 1214,
+      "departments": [
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 188,
+          "percentage": 14.8
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 105,
+          "percentage": 7.9
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 94,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 71,
+          "percentage": 5.4
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 66,
+          "percentage": 12.0
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 59,
+          "percentage": 1.2
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 58,
+          "percentage": 8.0
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 56,
+          "percentage": 11.4
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 51,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 50,
+          "percentage": 5.8
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 48,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 33,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 32,
+          "percentage": 3.2
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 32,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 25,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 24,
+          "percentage": 3.4
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 23,
+          "percentage": 19.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 18,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 14,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 13,
+          "percentage": 14.9
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 13,
+          "percentage": 6.6
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 9,
+          "percentage": 12.9
+        },
+        {
+          "organization": "Canada Deposit Insurance Corporation",
+          "request_count": 8,
+          "percentage": 72.7
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 8,
+          "percentage": 22.2
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 7,
+          "percentage": 12.7
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 6,
+          "percentage": 8.0
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 6,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Marine Atlantic Inc",
+          "request_count": 6,
+          "percentage": 35.3
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 6,
+          "percentage": 6.9
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 5,
+          "percentage": 1.2
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 5,
+          "percentage": 7.4
+        },
+        {
+          "organization": "Canadian Museum for Human Rights",
+          "request_count": 4,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 4,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 4,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 4,
+          "percentage": 7.3
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 3,
+          "percentage": 8.1
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 3,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canada Science and Technology Museum",
+          "request_count": 3,
+          "percentage": 37.5
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 3,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 3,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 3,
+          "percentage": 9.7
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 2,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 2,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 2,
+          "percentage": 13.3
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 2,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 2,
+          "percentage": 8.7
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 2,
+          "percentage": 4.5
+        },
+        {
+          "organization": "Military Grievances External Review Committee",
+          "request_count": 2,
+          "percentage": 28.6
+        },
+        {
+          "organization": "Northern Pipeline Agency Canada",
+          "request_count": 2,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 2,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Accessibility Standards Canada",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canada-Newfoundland and Labrador Offshore Petroleum Board",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 1,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Canada School of Public Service",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canadian Museum of Immigration at Pier 21",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Farm Credit Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Great Lakes Pilotage Authority Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 1,
+          "percentage": 10.0
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 1,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Old Port of Montreal Corporation Inc",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Royal Canadian Mint",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "The National Battlefields Commission",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 1,
+          "percentage": 3.1
+        }
+      ]
+    },
+    {
+      "theme": "Contracts / Procurement",
+      "num_departments": 66,
+      "total_requests": 955,
+      "departments": [
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 104,
+          "percentage": 10.4
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 76,
+          "percentage": 10.4
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 68,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 63,
+          "percentage": 5.0
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 62,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 57,
+          "percentage": 5.7
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 47,
+          "percentage": 3.5
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 44,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 38,
+          "percentage": 4.4
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 36,
+          "percentage": 7.3
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 34,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 32,
+          "percentage": 4.7
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 31,
+          "percentage": 2.4
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 27,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 25,
+          "percentage": 3.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 24,
+          "percentage": 3.4
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 14,
+          "percentage": 10.8
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 12,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 10,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Military Police Complaints Commission of Canada",
+          "request_count": 10,
+          "percentage": 52.6
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 10,
+          "percentage": 18.2
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 9,
+          "percentage": 10.3
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 8,
+          "percentage": 18.2
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 8,
+          "percentage": 5.2
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 7,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 7,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 6,
+          "percentage": 0.5
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 6,
+          "percentage": 8.8
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 6,
+          "percentage": 5.1
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 5,
+          "percentage": 7.1
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 5,
+          "percentage": 38.5
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 5,
+          "percentage": 15.6
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 4,
+          "percentage": 10.8
+        },
+        {
+          "organization": "Canada School of Public Service",
+          "request_count": 4,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 4,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 3,
+          "percentage": 10.0
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 3,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Public Services and Procurement Canada",
+          "request_count": 3,
+          "percentage": 42.9
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 3,
+          "percentage": 5.5
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 2,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 2,
+          "percentage": 8.7
+        },
+        {
+          "organization": "Canadian Commercial Corporation",
+          "request_count": 2,
+          "percentage": 15.4
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 2,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Jacques Cartier and Champlain Bridges Incorporated",
+          "request_count": 2,
+          "percentage": 66.7
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 2,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Old Port of Montreal Corporation Inc",
+          "request_count": 2,
+          "percentage": 40.0
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 2,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Canada Science and Technology Museum",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 1,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 1,
+          "percentage": 7.1
+        },
+        {
+          "organization": "Canadian Museum for Human Rights",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Defence Construction Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 1,
+          "percentage": 3.2
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Marine Atlantic Inc",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Office of the Administrator of the Fund for Railway Accidents Involving Designat",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Office of the Auditor General of Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Parc Downsview Park Inc",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Prince Rupert Port Authority",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "The National Battlefields Commission",
+          "request_count": 1,
+          "percentage": 50.0
+        }
+      ]
+    },
+    {
+      "theme": "Briefing Notes / Memoranda",
+      "num_departments": 64,
+      "total_requests": 7432,
+      "departments": [
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 1333,
+          "percentage": 26.1
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 1058,
+          "percentage": 65.9
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 782,
+          "percentage": 40.9
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 661,
+          "percentage": 40.9
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 562,
+          "percentage": 11.8
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 396,
+          "percentage": 45.9
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 303,
+          "percentage": 42.3
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 301,
+          "percentage": 43.9
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 244,
+          "percentage": 24.4
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 238,
+          "percentage": 39.5
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 234,
+          "percentage": 18.4
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 210,
+          "percentage": 15.8
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 196,
+          "percentage": 35.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 136,
+          "percentage": 10.4
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 107,
+          "percentage": 24.7
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 100,
+          "percentage": 13.7
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 66,
+          "percentage": 56.9
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 37,
+          "percentage": 18.9
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 32,
+          "percentage": 6.5
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 31,
+          "percentage": 3.1
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 30,
+          "percentage": 19.6
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 27,
+          "percentage": 3.8
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 26,
+          "percentage": 56.5
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 23,
+          "percentage": 32.4
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 22,
+          "percentage": 40.0
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 21,
+          "percentage": 17.4
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 20,
+          "percentage": 28.6
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 19,
+          "percentage": 37.3
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 17,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 17,
+          "percentage": 30.9
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 15,
+          "percentage": 17.2
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 15,
+          "percentage": 48.4
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 15,
+          "percentage": 22.1
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 14,
+          "percentage": 41.2
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 12,
+          "percentage": 9.2
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 11,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 8,
+          "percentage": 34.8
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 8,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 8,
+          "percentage": 9.2
+        },
+        {
+          "organization": "Canadian Commercial Corporation",
+          "request_count": 7,
+          "percentage": 53.8
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 6,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 6,
+          "percentage": 35.3
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 6,
+          "percentage": 18.2
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 6,
+          "percentage": 18.8
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 5,
+          "percentage": 29.4
+        },
+        {
+          "organization": "Military Police Complaints Commission of Canada",
+          "request_count": 5,
+          "percentage": 26.3
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 4,
+          "percentage": 22.2
+        },
+        {
+          "organization": "Public Sector Pension Investment Board",
+          "request_count": 4,
+          "percentage": 66.7
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 4,
+          "percentage": 3.4
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 3,
+          "percentage": 4.0
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 3,
+          "percentage": 11.5
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 2,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Elections Canada",
+          "request_count": 2,
+          "percentage": 66.7
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 2,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Office of the Superintendent of Financial Institutions Canada",
+          "request_count": 2,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Yukon Environmental and Socio-economic Assessment Board",
+          "request_count": 2,
+          "percentage": 66.7
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 1,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 1,
+          "percentage": 7.1
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 1,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Communications Security Establishment Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Office of the Auditor General of Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Royal Canadian Mint",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Standards Council of Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Transport Canada",
+          "request_count": 1,
+          "percentage": 11.1
+        }
+      ]
+    },
+    {
+      "theme": "Budget / Fiscal Policy",
+      "num_departments": 55,
+      "total_requests": 381,
+      "departments": [
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 37,
+          "percentage": 7.5
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 32,
+          "percentage": 2.4
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 29,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 26,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 21,
+          "percentage": 2.1
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 21,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 18,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 17,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 15,
+          "percentage": 0.8
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 15,
+          "percentage": 2.1
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 13,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 12,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 10,
+          "percentage": 5.1
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 10,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 7,
+          "percentage": 10.0
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 7,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 7,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Marine Atlantic Inc",
+          "request_count": 7,
+          "percentage": 41.2
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 6,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 5,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 4,
+          "percentage": 28.6
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 4,
+          "percentage": 17.4
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 4,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 4,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 4,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 4,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 3,
+          "percentage": 17.6
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 3,
+          "percentage": 4.0
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 3,
+          "percentage": 18.8
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 2,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 2,
+          "percentage": 13.3
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 2,
+          "percentage": 2.8
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 2,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 2,
+          "percentage": 11.1
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 2,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 2,
+          "percentage": 6.2
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 1,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Canada Deposit Insurance Corporation",
+          "request_count": 1,
+          "percentage": 9.1
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Canada Lands Company CLC Limited",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 1,
+          "percentage": 3.2
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Old Port of Montreal Corporation Inc",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Pacific Economic Development Canada",
+          "request_count": 1,
+          "percentage": 5.3
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 1,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 1,
+          "percentage": 3.8
+        },
+        {
+          "organization": "Transport Canada",
+          "request_count": 1,
+          "percentage": 11.1
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 1,
+          "percentage": 1.8
+        }
+      ]
+    },
+    {
+      "theme": "Environment / Climate / Energy",
+      "num_departments": 44,
+      "total_requests": 436,
+      "departments": [
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 93,
+          "percentage": 21.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 39,
+          "percentage": 5.5
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 35,
+          "percentage": 3.5
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 30,
+          "percentage": 23.1
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 28,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 27,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 25,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 22,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 18,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 18,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 11,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 10,
+          "percentage": 1.8
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 9,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 6,
+          "percentage": 26.1
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 5,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 5,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 5,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 5,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 5,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 4,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 4,
+          "percentage": 0.1
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 4,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 3,
+          "percentage": 8.1
+        },
+        {
+          "organization": "Canada Development Investment Corporation",
+          "request_count": 3,
+          "percentage": 17.6
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 2,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 2,
+          "percentage": 3.9
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canada-Newfoundland and Labrador Offshore Petroleum Board",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canada Lands Company CLC Limited",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 1,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 1,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 1,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 1,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 1,
+          "percentage": 3.0
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 1,
+          "percentage": 2.8
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 1,
+          "percentage": 10.0
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Public Services and Procurement Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        }
+      ]
+    },
+    {
+      "theme": "Science / Research / Innovation",
+      "num_departments": 40,
+      "total_requests": 531,
+      "departments": [
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 117,
+          "percentage": 7.2
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 67,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 57,
+          "percentage": 4.4
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 37,
+          "percentage": 6.1
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 29,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 27,
+          "percentage": 2.4
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 23,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 22,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 18,
+          "percentage": 0.9
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 15,
+          "percentage": 22.1
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 14,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 12,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 11,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 9,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 9,
+          "percentage": 12.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 9,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 7,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 6,
+          "percentage": 5.0
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 6,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 4,
+          "percentage": 22.2
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 4,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 3,
+          "percentage": 17.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 3,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 3,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 3,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 1,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 1,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 1,
+          "percentage": 6.2
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Parole Board of Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 1,
+          "percentage": 1.8
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 1,
+          "percentage": 0.8
+        }
+      ]
+    },
+    {
+      "theme": "Indigenous / First Nations",
+      "num_departments": 38,
+      "total_requests": 310,
+      "departments": [
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 62,
+          "percentage": 40.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 40,
+          "percentage": 5.7
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 38,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 23,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 16,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 16,
+          "percentage": 48.5
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 15,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 12,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 12,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 10,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 7,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 7,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 7,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 7,
+          "percentage": 5.4
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 4,
+          "percentage": 0.4
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 4,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 3,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 2,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Accessibility Standards Canada",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 1,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 1,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 1,
+          "percentage": 6.2
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 1,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Office of the Administrator of the Ship-source Oil Pollution Fund operating unde",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Prince Rupert Port Authority",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Statistics Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Transport Canada",
+          "request_count": 1,
+          "percentage": 11.1
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 1,
+          "percentage": 3.1
+        }
+      ]
+    },
+    {
+      "theme": "Access to Information / Privacy",
+      "num_departments": 38,
+      "total_requests": 248,
+      "departments": [
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 42,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 29,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 27,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 15,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 14,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 11,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 11,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 9,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 9,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 7,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 6,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 6,
+          "percentage": 6.9
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 5,
+          "percentage": 0.9
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 5,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 4,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 4,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 4,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 4,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 4,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 4,
+          "percentage": 7.3
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 3,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 3,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 2,
+          "percentage": 4.5
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 2,
+          "percentage": 20.0
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 2,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 2,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 1,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canada Science and Technology Museum",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 1,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 1,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Laurentian Pilotage Authority Canada",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 1,
+          "percentage": 0.9
+        }
+      ]
+    },
+    {
+      "theme": "Expenses / Travel / Hospitality",
+      "num_departments": 38,
+      "total_requests": 272,
+      "departments": [
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 64,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 32,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 31,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 23,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 12,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 12,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 9,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 7,
+          "percentage": 0.5
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 7,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 6,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 6,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 6,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 5,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 5,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 5,
+          "percentage": 14.7
+        },
+        {
+          "organization": "Canada Council for the Arts",
+          "request_count": 4,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 4,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 4,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 4,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 3,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 2,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 2,
+          "percentage": 6.2
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 1,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canadian Northern Economic Development Agency",
+          "request_count": 1,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Montreal Port Authority",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "National Film Board",
+          "request_count": 1,
+          "percentage": 6.2
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 1,
+          "percentage": 2.8
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Office of the Administrator of the Ship-source Oil Pollution Fund operating unde",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 1,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 1,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Yukon Environmental and Socio-economic Assessment Board",
+          "request_count": 1,
+          "percentage": 33.3
+        }
+      ]
+    },
+    {
+      "theme": "COVID-19 / Pandemic",
+      "num_departments": 34,
+      "total_requests": 420,
+      "departments": [
+        {
+          "organization": "Health Canada",
+          "request_count": 79,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 49,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 45,
+          "percentage": 3.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 35,
+          "percentage": 2.8
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 21,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 19,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 19,
+          "percentage": 16.4
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 17,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 13,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 12,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 11,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 11,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 11,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 9,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 9,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 6,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 5,
+          "percentage": 5.7
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 5,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 5,
+          "percentage": 7.0
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 5,
+          "percentage": 19.2
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 4,
+          "percentage": 13.3
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 4,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 4,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Military Grievances External Review Committee",
+          "request_count": 4,
+          "percentage": 57.1
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 3,
+          "percentage": 0.4
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 3,
+          "percentage": 4.4
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 3,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Public Services and Procurement Canada",
+          "request_count": 2,
+          "percentage": 28.6
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 1,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 1,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 1,
+          "percentage": 1.3
+        }
+      ]
+    },
+    {
+      "theme": "Law Enforcement / Policing",
+      "num_departments": 32,
+      "total_requests": 806,
+      "departments": [
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 469,
+          "percentage": 35.2
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 65,
+          "percentage": 5.7
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 56,
+          "percentage": 4.4
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 26,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 26,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 23,
+          "percentage": 45.1
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 20,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 14,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 14,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 12,
+          "percentage": 1.4
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 11,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 10,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 8,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 8,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 7,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 5,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 5,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 5,
+          "percentage": 0.1
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 5,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 4,
+          "percentage": 7.3
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 2,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 1,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Canada Post",
+          "request_count": 1,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Elections Canada",
+          "request_count": 1,
+          "percentage": 33.3
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 1,
+          "percentage": 3.0
+        },
+        {
+          "organization": "Office of the Commissioner of Lobbying of Canada",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 1,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 1,
+          "percentage": 3.1
+        }
+      ]
+    },
+    {
+      "theme": "Tax Policy / Reform",
+      "num_departments": 30,
+      "total_requests": 427,
+      "departments": [
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 221,
+          "percentage": 16.9
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 64,
+          "percentage": 4.0
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 22,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 15,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 14,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 13,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 11,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 8,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 7,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 7,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 5,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 4,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 3,
+          "percentage": 0.6
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 3,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 2,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 2,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 1,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Civilian Review and Complaints Commission for the RCMP",
+          "request_count": 1,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Public Sector Pension Investment Board",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 1,
+          "percentage": 0.1
+        }
+      ]
+    },
+    {
+      "theme": "Health / Pharmaceuticals / Safety",
+      "num_departments": 30,
+      "total_requests": 3989,
+      "departments": [
+        {
+          "organization": "Health Canada",
+          "request_count": 3704,
+          "percentage": 77.9
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 39,
+          "percentage": 3.9
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 26,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 25,
+          "percentage": 5.1
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 24,
+          "percentage": 1.9
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 18,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 18,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 17,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Patented Medicine Prices Review Board Canada",
+          "request_count": 17,
+          "percentage": 19.5
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 17,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 10,
+          "percentage": 1.2
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 10,
+          "percentage": 1.4
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 9,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 8,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 8,
+          "percentage": 6.9
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 6,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canadian Institutes of Health Research",
+          "request_count": 5,
+          "percentage": 7.0
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 5,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 4,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 3,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 3,
+          "percentage": 0.1
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 3,
+          "percentage": 2.5
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 2,
+          "percentage": 5.9
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 2,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 1,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Canadian Centre for Occupational Health and Safety",
+          "request_count": 1,
+          "percentage": 6.7
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Federal Economic Development Agency for Southern Ontario",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Public Sector Pension Investment Board",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 1,
+          "percentage": 3.8
+        }
+      ]
+    },
+    {
+      "theme": "Immigration / Refugees / Citizenship",
+      "num_departments": 28,
+      "total_requests": 1729,
+      "departments": [
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 1244,
+          "percentage": 24.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 247,
+          "percentage": 19.5
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 49,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 44,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Immigration and Refugee Board of Canada",
+          "request_count": 32,
+          "percentage": 42.7
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 17,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 13,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 12,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 11,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 9,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 7,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 5,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 5,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 5,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 4,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 4,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 3,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "National Gallery of Canada",
+          "request_count": 1,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Old Port of Montreal Corporation Inc",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "Public Health Agency of Canada",
+          "request_count": 1,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Vancouver Fraser Port Authority",
+          "request_count": 1,
+          "percentage": 3.1
+        }
+      ]
+    },
+    {
+      "theme": "National Defence / Military",
+      "num_departments": 28,
+      "total_requests": 324,
+      "departments": [
+        {
+          "organization": "National Defence",
+          "request_count": 149,
+          "percentage": 20.4
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 70,
+          "percentage": 6.1
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 31,
+          "percentage": 1.6
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 12,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 9,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 7,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 7,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 7,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 5,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 4,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 2,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 2,
+          "percentage": 0.0
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Canada School of Public Service",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Commercial Corporation",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 1,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Military Police Complaints Commission of Canada",
+          "request_count": 1,
+          "percentage": 5.3
+        },
+        {
+          "organization": "Montreal Port Authority",
+          "request_count": 1,
+          "percentage": 20.0
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Office of the Commissioner of Official Languages",
+          "request_count": 1,
+          "percentage": 4.2
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 1,
+          "percentage": 1.8
+        }
+      ]
+    },
+    {
+      "theme": "Financial Sector / Banking",
+      "num_departments": 26,
+      "total_requests": 172,
+      "departments": [
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 35,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 25,
+          "percentage": 12.8
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 19,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 18,
+          "percentage": 2.1
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 14,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Canada Infrastructure Bank",
+          "request_count": 12,
+          "percentage": 17.1
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 8,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Financial Consumer Agency of Canada",
+          "request_count": 6,
+          "percentage": 19.4
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 5,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 5,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 3,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 2,
+          "percentage": 4.5
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 2,
+          "percentage": 0.0
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Business Development Bank of Canada",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canada Deposit Insurance Corporation",
+          "request_count": 1,
+          "percentage": 9.1
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Financial Transactions and Reports Analysis Centre of Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Hamilton-Oshawa Port Authority",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 1,
+          "percentage": 0.8
+        }
+      ]
+    },
+    {
+      "theme": "Pensions / Retirement / Benefits",
+      "num_departments": 25,
+      "total_requests": 147,
+      "departments": [
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 34,
+          "percentage": 3.9
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 23,
+          "percentage": 3.3
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 17,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 14,
+          "percentage": 0.9
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 7,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 7,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 6,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 6,
+          "percentage": 26.1
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 5,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 4,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 3,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 3,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 3,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 2,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canada-Newfoundland and Labrador Offshore Petroleum Board",
+          "request_count": 1,
+          "percentage": 12.5
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 1,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Office of the Administrator of the Ship-source Oil Pollution Fund operating unde",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "VIA Rail Canada Inc",
+          "request_count": 1,
+          "percentage": 0.8
+        }
+      ]
+    },
+    {
+      "theme": "Housing / Real Estate",
+      "num_departments": 25,
+      "total_requests": 111,
+      "departments": [
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 54,
+          "percentage": 27.6
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 18,
+          "percentage": 2.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 5,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 5,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 3,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 3,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 2,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 1,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canadian Museum for Human Rights",
+          "request_count": 1,
+          "percentage": 8.3
+        },
+        {
+          "organization": "Canadian Museum of History",
+          "request_count": 1,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Canadian Museum of Immigration at Pier 21",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Defence Construction Canada",
+          "request_count": 1,
+          "percentage": 50.0
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Indigenous Services Canada",
+          "request_count": 1,
+          "percentage": 3.0
+        },
+        {
+          "organization": "Pacific Economic Development Canada",
+          "request_count": 1,
+          "percentage": 5.3
+        },
+        {
+          "organization": "Prince Rupert Port Authority",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Telefilm Canada",
+          "request_count": 1,
+          "percentage": 14.3
+        }
+      ]
+    },
+    {
+      "theme": "Food Safety / Agriculture",
+      "num_departments": 25,
+      "total_requests": 455,
+      "departments": [
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 194,
+          "percentage": 19.4
+        },
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 144,
+          "percentage": 14.4
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 28,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 20,
+          "percentage": 2.8
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 17,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 7,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 6,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Canadian Grain Commission",
+          "request_count": 5,
+          "percentage": 35.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 5,
+          "percentage": 0.6
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 4,
+          "percentage": 0.3
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 4,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 3,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 3,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 3,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canada Energy Regulator",
+          "request_count": 1,
+          "percentage": 4.3
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Farm Credit Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Office of the Administrator of the Ship-source Oil Pollution Fund operating unde",
+          "request_count": 1,
+          "percentage": 25.0
+        }
+      ]
+    },
+    {
+      "theme": "Trade / International",
+      "num_departments": 23,
+      "total_requests": 244,
+      "departments": [
+        {
+          "organization": "Canadian Food Inspection Agency",
+          "request_count": 71,
+          "percentage": 7.1
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 42,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 38,
+          "percentage": 3.0
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 27,
+          "percentage": 2.7
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 9,
+          "percentage": 1.3
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 8,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 7,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 7,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 5,
+          "percentage": 0.3
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 5,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 3,
+          "percentage": 3.4
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 3,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 2,
+          "percentage": 1.5
+        },
+        {
+          "organization": "Atlantic Canada Opportunities Agency",
+          "request_count": 1,
+          "percentage": 2.2
+        },
+        {
+          "organization": "Canada Economic Development for Quebec Regions",
+          "request_count": 1,
+          "percentage": 5.6
+        },
+        {
+          "organization": "Canada Mortgage and Housing Corporation",
+          "request_count": 1,
+          "percentage": 0.5
+        },
+        {
+          "organization": "Canadian Commercial Corporation",
+          "request_count": 1,
+          "percentage": 7.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        }
+      ]
+    },
+    {
+      "theme": "Elections / Democratic Process",
+      "num_departments": 22,
+      "total_requests": 128,
+      "departments": [
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 40,
+          "percentage": 2.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 33,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 10,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 6,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 6,
+          "percentage": 0.8
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 5,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 4,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 2,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Accessibility Standards Canada",
+          "request_count": 1,
+          "percentage": 16.7
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canada Revenue Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canadian Space Agency",
+          "request_count": 1,
+          "percentage": 2.9
+        },
+        {
+          "organization": "Crown-Indigenous Relations and Northern Affairs Canada",
+          "request_count": 1,
+          "percentage": 0.7
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Office of the Auditor General of Canada",
+          "request_count": 1,
+          "percentage": 25.0
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 1,
+          "percentage": 1.8
+        }
+      ]
+    },
+    {
+      "theme": "Security / Intelligence",
+      "num_departments": 22,
+      "total_requests": 204,
+      "departments": [
+        {
+          "organization": "Canadian Security Intelligence Service",
+          "request_count": 82,
+          "percentage": 14.9
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 33,
+          "percentage": 1.7
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 26,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 12,
+          "percentage": 2.0
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 8,
+          "percentage": 0.5
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 8,
+          "percentage": 1.1
+        },
+        {
+          "organization": "Department of Justice Canada",
+          "request_count": 7,
+          "percentage": 1.0
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 5,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Administrative Tribunals Support Service of Canada",
+          "request_count": 2,
+          "percentage": 2.3
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Fisheries and Oceans Canada",
+          "request_count": 2,
+          "percentage": 0.3
+        },
+        {
+          "organization": "Treasury Board of Canada Secretariat",
+          "request_count": 2,
+          "percentage": 3.6
+        },
+        {
+          "organization": "Agriculture and Agri-Food Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        },
+        {
+          "organization": "National Security and Intelligence Review Agency",
+          "request_count": 1,
+          "percentage": 10.0
+        },
+        {
+          "organization": "Office of the Information Commissioner of Canada",
+          "request_count": 1,
+          "percentage": 1.8
+        },
+        {
+          "organization": "Privy Council Office",
+          "request_count": 1,
+          "percentage": 2.9
+        }
+      ]
+    },
+    {
+      "theme": "Telecommunications / Broadcasting",
+      "num_departments": 17,
+      "total_requests": 64,
+      "departments": [
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 20,
+          "percentage": 1.2
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 19,
+          "percentage": 3.2
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Health Canada",
+          "request_count": 3,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Broadcasting Company",
+          "request_count": 2,
+          "percentage": 15.4
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 2,
+          "percentage": 0.4
+        },
+        {
+          "organization": "Department of Finance Canada",
+          "request_count": 2,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 2,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canada Border Services Agency",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Canadian Radio-television and Telecommunications Commission",
+          "request_count": 1,
+          "percentage": 100.0
+        },
+        {
+          "organization": "Department of Housing Infrastructure and Communities",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Employment and Social Development Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Environment and Climate Change Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Immigration Refugees and Citizenship Canada",
+          "request_count": 1,
+          "percentage": 0.0
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "National Research Council Canada",
+          "request_count": 1,
+          "percentage": 1.5
+        }
+      ]
+    },
+    {
+      "theme": "Nuclear / Atomic Energy",
+      "num_departments": 8,
+      "total_requests": 22,
+      "departments": [
+        {
+          "organization": "Canadian Nuclear Safety Commission",
+          "request_count": 12,
+          "percentage": 27.3
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 3,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Atomic Energy of Canada Limited",
+          "request_count": 2,
+          "percentage": 5.4
+        },
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Innovation Science and Economic Development Canada",
+          "request_count": 1,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "National Defence",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Natural Resources Canada",
+          "request_count": 1,
+          "percentage": 0.8
+        }
+      ]
+    },
+    {
+      "theme": "Corrections / Parole",
+      "num_departments": 6,
+      "total_requests": 106,
+      "departments": [
+        {
+          "organization": "Correctional Service of Canada",
+          "request_count": 89,
+          "percentage": 18.1
+        },
+        {
+          "organization": "Library and Archives Canada",
+          "request_count": 6,
+          "percentage": 0.5
+        },
+        {
+          "organization": "The Correctional Investigator Canada",
+          "request_count": 5,
+          "percentage": 19.2
+        },
+        {
+          "organization": "Global Affairs Canada",
+          "request_count": 4,
+          "percentage": 0.2
+        },
+        {
+          "organization": "Canadian Heritage",
+          "request_count": 1,
+          "percentage": 0.1
+        },
+        {
+          "organization": "Royal Canadian Mounted Police",
+          "request_count": 1,
+          "percentage": 0.1
+        }
+      ]
+    }
+  ]
+}
